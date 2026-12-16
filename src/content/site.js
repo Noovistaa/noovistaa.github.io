@@ -24,7 +24,7 @@ export const site = {
   formEndpoint: '',
 
   socials: [
-    { label: 'LinkedIn', url: 'https://www.linkedin.com/' },
+    { label: 'LinkedIn', url: 'https://www.linkedin.com/company/noovistaa' },
     { label: 'GitHub', url: 'https://github.com/ZakriyaParacha46' },
   ],
 }
