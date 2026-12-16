@@ -46,6 +46,14 @@ export const team = [
     skills: ['Artificial intelligence', 'Machine learning', 'Data'],
     links: [{ label: 'LinkedIn', url: 'https://www.linkedin.com/in/aazain-umrani/' }],
   },
+  {
+    name: 'Brig Naseem Ahmed (R)',
+    role: 'Consultant',
+    photo: '', // e.g. 'images/team/naseem.jpg'
+    bio: '',
+    skills: [],
+    links: [],
+  },
 ]
 
 // The "join us" card shown after the team. Set show: false to hide it.

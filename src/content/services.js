@@ -6,7 +6,7 @@
 //    slug         short unique id used in the link, lowercase-with-dashes
 //    icon         one of the names listed in src/components/ui/Icon.jsx
 //    animation    the moving banner at the top of the popup. One of: electronics, pcb,
-//                 embedded, signal, code, apps, iot, neural, vision, drone
+//                 embedded, signal, code, apps, iot, neural, vision
 //                 (leave it out to show the icon instead)
 //    summary      one line, shown in the list
 //    description  a short paragraph, shown in the popup
@@ -207,22 +207,21 @@ export const serviceGroups = [
         deliverables: ['Vision models', 'Camera systems', 'Integration into your product'],
       },
       {
-        slug: 'robotics-drones',
-        animation: 'drone',
-        icon: 'Drone',
-        title: 'Robotics & Drone Systems',
-        summary: 'Control systems that make drones and robots move precisely and reliably.',
+        slug: 'robotics-automation',
+        icon: 'Bot',
+        title: 'Robotics & Automation',
+        summary: 'Control systems that make robots and machines move precisely and reliably.',
         description:
-          'We combine hardware, embedded control and intelligent software to build drones and robots that move precisely, stay stable and respond reliably.',
+          'We combine hardware, embedded control and intelligent software to build robots and automated machines that move precisely, stay stable and respond reliably.',
         whatWeDo: [
-          'Flight and motion control',
+          'Motion control',
           'Sensor fusion and stabilisation',
           'Motor control',
           'Navigation and path planning',
-          'Ground control software',
+          'Monitoring and control software',
           'Testing and tuning',
         ],
-        deliverables: ['Control firmware', 'Ground control software', 'Tested prototypes'],
+        deliverables: ['Control firmware', 'Monitoring and control software', 'Tested prototypes'],
       },
     ],
   },
