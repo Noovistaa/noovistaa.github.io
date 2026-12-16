@@ -14,7 +14,7 @@ export const site = {
   logoIncludesName: false,
 
   // TODO before launch: replace with your real contact details.
-  email: 'hello@yourdomain.com',
+  email: 'info@noovistaa.com',
   phone: '', // leave empty ('') to hide it
   location: 'Islamabad, Pakistan',
   address: 'Office 303, Floor 3, Rawat Technology Park', // street address, shown above the city ('' to hide)
